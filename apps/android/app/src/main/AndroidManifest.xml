@@ -23,7 +23,7 @@
     <!-- The VPN's allowed list names the game, which needs it visible (API 30+);
          also Open Genshin. -->
     <queries>
-        <package android:name="com.miHoYo.GenshinImpact" />
+        <package android:name="com.miHoYo.Yuanshen" />
         <!-- Custom Tabs for the links. -->
         <intent>
             <action android:name="android.support.customtabs.action.CustomTabsService" />

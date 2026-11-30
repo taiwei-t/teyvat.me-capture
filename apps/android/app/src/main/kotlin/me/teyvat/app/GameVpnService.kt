@@ -327,7 +327,7 @@ class GameVpnService : VpnService() {
     }
 
     companion object {
-        const val GAME_PACKAGE = "com.miHoYo.GenshinImpact"
+        const val GAME_PACKAGE = "com.miHoYo.Yuanshen"
         const val ACTION_STOP = "me.teyvat.app.STOP"
         /** The forwarder's virtual resolver (`VIRTUAL_DNS` in android/native). */
         private const val VIRTUAL_DNS = "10.111.0.53"
